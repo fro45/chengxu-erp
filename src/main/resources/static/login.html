@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 · 澄序进销存</title>
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="login-body">
+<div class="login-shell">
+    <section class="login-brand">
+        <div class="brand-mark">澄</div>
+        <h1>澄序进销存</h1>
+        <p>面向小型贸易公司的采购、仓储与销售出库作业台。单据闭环、库存可追溯、权限按岗位隔离。</p>
+        <ul>
+            <li>采购单从草稿到入库全程可追踪</li>
+            <li>出入库与盘点自动写入库存流水</li>
+            <li>超收、超卖在服务端直接拒绝</li>
+        </ul>
+    </section>
+    <section class="login-panel">
+        <h2>登录系统</h2>
+        <p class="muted">请使用岗位账号进入对应业务模块</p>
+        <form id="loginForm">
+            <label>用户名
+                <input id="username" name="username" autocomplete="username" placeholder="请输入用户名">
+            </label>
+            <label>密码
+                <input id="password" name="password" type="password" autocomplete="current-password" placeholder="请输入密码">
+            </label>
+            <div id="loginError" class="form-error" hidden></div>
+            <button type="submit" class="btn primary block">进入工作台</button>
+        </form>
+        <div class="demo-accounts">
+            <div><strong>管理员</strong> admin / Admin@2026</div>
+            <div><strong>采购员</strong> buyer / Buyer@2026</div>
+            <div><strong>仓管</strong> keeper / Keeper@2026</div>
+        </div>
+    </section>
+</div>
+<script src="/js/login.js"></script>
+</body>
+</html>

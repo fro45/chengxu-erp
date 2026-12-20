@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>澄序进销存</title>
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-mark small">澄</div>
+            <div>
+                <strong>澄序进销存</strong>
+                <span>贸易仓储作业台</span>
+            </div>
+        </div>
+        <nav id="menu" class="menu"></nav>
+        <div class="sidebar-foot">内部业务系统 · 仅供授权岗位使用</div>
+    </aside>
+    <div class="main">
+        <header class="topbar">
+            <div>
+                <h1 id="pageTitle">工作台</h1>
+                <p id="pageDesc" class="muted">今日经营与库存概况</p>
+            </div>
+            <div class="topbar-user">
+                <div>
+                    <strong id="userName">—</strong>
+                    <span id="userRole" class="muted">—</span>
+                </div>
+                <button id="logoutBtn" class="btn ghost">退出</button>
+            </div>
+        </header>
+        <main id="view" class="view"></main>
+    </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+<div id="modalRoot"></div>
+<script src="/js/app.js"></script>
+</body>
+</html>
